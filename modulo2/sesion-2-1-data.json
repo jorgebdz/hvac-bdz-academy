@@ -1,0 +1,203 @@
+{
+  "title": "M2.1 · Cargas térmicas",
+  "version": "2026-12-15",
+  "minutes": 120,
+  "slides": [
+    {
+      "n": 1,
+      "stage": "Inicio",
+      "title": "Del fundamento al cálculo térmico",
+      "detail": "Los datos primero; el software después.",
+      "minutes": 2
+    },
+    {
+      "n": 2,
+      "stage": "Ruta",
+      "title": "Una sesión con resultados verificables",
+      "detail": "Repaso, unidades, caso BDZ, cálculo, modelo arquitectónico y cierre.",
+      "minutes": 3
+    },
+    {
+      "n": 3,
+      "stage": "Repaso",
+      "title": "Lo que vamos a reforzar",
+      "detail": "Ciclo frigorífico, expansión, ventilación frente a recirculación y unidades.",
+      "minutes": 3
+    },
+    {
+      "n": 4,
+      "stage": "Ciclo",
+      "title": "Cuatro componentes; una función",
+      "detail": "Evaporador absorbe calor; compresor comprime vapor; condensador rechaza calor; expansión reduce presión.",
+      "minutes": 4
+    },
+    {
+      "n": 5,
+      "stage": "Ciclo",
+      "title": "¿Qué hace realmente el compresor?",
+      "detail": "No comprime el aire del recinto ni convierte por sí mismo el refrigerante en líquido.",
+      "minutes": 4
+    },
+    {
+      "n": 6,
+      "stage": "Aire",
+      "title": "Ventilación ≠ recirculación",
+      "detail": "Ventilación: aire exterior intencional. Recirculación: aire del recinto tratado nuevamente. Infiltración: no controlada.",
+      "minutes": 4
+    },
+    {
+      "n": 7,
+      "stage": "Concepto",
+      "title": "Sensible y latente",
+      "detail": "Sensible modifica principalmente temperatura; latente modifica el contenido de humedad. Ambas forman la carga total.",
+      "minutes": 5
+    },
+    {
+      "n": 8,
+      "stage": "Concepto",
+      "title": "Temperatura y humedad relativa",
+      "detail": "24 °C y 50 % HR son dos condiciones distintas. La HR cambia con la temperatura aun sin añadir agua.",
+      "minutes": 3
+    },
+    {
+      "n": 9,
+      "stage": "Unidades",
+      "title": "TR, BTU/h, kW y CFM",
+      "detail": "1 TR = 12,000 BTU/h ≈ 3.517 kW térmicos. CFM mide flujo de aire, no potencia.",
+      "minutes": 3
+    },
+    {
+      "n": 10,
+      "stage": "Ejercicio",
+      "title": "18,000 BTU/h equivalen a...",
+      "detail": "18,000 ÷ 12,000 = 1.5 TR. Convertir una unidad no es seleccionar un equipo.",
+      "minutes": 3
+    },
+    {
+      "n": 11,
+      "stage": "Cargas",
+      "title": "¿Qué es una carga térmica?",
+      "detail": "La tasa de calor a retirar para mantener las condiciones interiores de diseño.",
+      "minutes": 4
+    },
+    {
+      "n": 12,
+      "stage": "Cargas",
+      "title": "¿De dónde proviene el calor?",
+      "detail": "Envolvente, radiación solar, ocupación, iluminación, equipos, ventilación, infiltración y horarios.",
+      "minutes": 4
+    },
+    {
+      "n": 13,
+      "stage": "Caso BDZ",
+      "title": "Cinco espacios: una misma base",
+      "detail": "Guadalajara; planta baja; 24 °C y 50 % HR; altura 2.70 m; plenum 0.40 m; L–V 08:00–18:00.",
+      "minutes": 3
+    },
+    {
+      "n": 14,
+      "stage": "Plano",
+      "title": "Primero leemos la arquitectura",
+      "detail": "Ubicar fachadas, orientación, ventanas, dimensiones y condiciones de colindancia.",
+      "minutes": 4
+    },
+    {
+      "n": 15,
+      "stage": "Caso BDZ",
+      "title": "Datos oficiales por espacio",
+      "detail": "Recepción: 12 m², 2 personas, Oeste, 250 W equipos. Dirección: 16 m², 1, Norte, 180 W. Operativa: 20 m², 4, Sur, 600 W. Sala: 24 m², 6, Este, 350 W. Archivo: 6 m², 1, interior, 500 W.",
+      "minutes": 4
+    },
+    {
+      "n": 16,
+      "stage": "Actividad",
+      "title": "Predecir antes de calcular",
+      "detail": "Elige el espacio de mayor carga estimada y justifica tu hipótesis con tres variables.",
+      "minutes": 3
+    },
+    {
+      "n": 17,
+      "stage": "Método",
+      "title": "Del plano a la interpretación",
+      "detail": "Plano → levantamiento → captura → cálculo → lectura del resultado → auditoría.",
+      "minutes": 4
+    },
+    {
+      "n": 18,
+      "stage": "Software",
+      "title": "Abrir HVAC BDZ Load",
+      "detail": "Abrir el proyecto «Oficina Administrativa BDZ», Guadalajara, 24 °C y 50 % HR. Crear Recepción.",
+      "minutes": 3
+    },
+    {
+      "n": 19,
+      "stage": "Práctica",
+      "title": "Recepción: ficha de datos",
+      "detail": "12 m², 2 personas, Oeste, ventana 2 × 1.5 m, iluminación 120 W, equipos 250 W, altura 2.70 m.",
+      "minutes": 4
+    },
+    {
+      "n": 20,
+      "stage": "Control",
+      "title": "Revisión antes de calcular",
+      "detail": "Confirmar clima, geometría, personas, ventana, fachada, potencia, horario y aire exterior aplicable.",
+      "minutes": 6
+    },
+    {
+      "n": 21,
+      "stage": "Software",
+      "title": "Calcular, observar y explicar",
+      "detail": "Registrar carga sensible, latente, total y las fuentes dominantes sin inventar resultados.",
+      "minutes": 13
+    },
+    {
+      "n": 22,
+      "stage": "Comparación",
+      "title": "Recepción y Sala de Juntas",
+      "detail": "Recepción: 12 m², 2 personas y 120 W de iluminación. Sala: 24 m², 6 personas y 288 W.",
+      "minutes": 5
+    },
+    {
+      "n": 23,
+      "stage": "Experimento",
+      "title": "Cambiar una sola variable",
+      "detail": "Modificar ocupación de 2 a 6 personas y comparar sensible, latente y total.",
+      "minutes": 3
+    },
+    {
+      "n": 24,
+      "stage": "Laboratorio abierto",
+      "title": "Un modelo arquitectónico real",
+      "detail": "Identificar áreas, alturas, orientación, ventanas y uso. No precargar ni inventar datos.",
+      "minutes": 8
+    },
+    {
+      "n": 25,
+      "stage": "Laboratorio abierto",
+      "title": "Datos confirmados y pendientes",
+      "detail": "Distinguir confirmado, modelado, desconocido y supuesto. No mezclar el modelo abierto con el caso BDZ.",
+      "minutes": 6
+    },
+    {
+      "n": 26,
+      "stage": "Lecturas",
+      "title": "R1–R4: leer para responder",
+      "detail": "R1 ciclo y aire. R2 psicrometría y unidades. R3 cargas y envolvente. R4 datos desde modelos BIM.",
+      "minutes": 4
+    },
+    {
+      "n": 27,
+      "stage": "Evaluación",
+      "title": "Cinco preguntas de salida",
+      "detail": "Compresor; ventilación/recirculación; sensible/latente; equivalencia de 1 TR; por qué verificar el plano.",
+      "minutes": 3
+    },
+    {
+      "n": 28,
+      "stage": "Cierre",
+      "title": "Preparación de la siguiente clase",
+      "detail": "Completar los cinco espacios BDZ, preguntas de lecturas y lista de datos faltantes del laboratorio.",
+      "minutes": 5
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-/* HVAC BDZ Academy PWA: core v16, cache tolerante a recursos faltantes */
-const CACHE_NAME='hvac-bdz-academy-core-v16';
+/* HVAC BDZ Academy PWA: core v17, cache tolerante a recursos faltantes */
+const CACHE_NAME='hvac-bdz-academy-core-v17';
 const CORE_ASSETS=['/','/index.html','/academy.css','/academy-nav.js','/manifest.json','/offline.html','/modulo1/index.html','/modulo2/index.html','/modulo3/index.html','/modulo4/index.html','/biblioteca/index.html','/biblioteca/m1-historia-aire-acondicionado.html','/evaluaciones/index.html'];
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await Promise.allSettled(CORE_ASSETS.map(async path=>{const response=await fetch(path,{cache:'reload'});if(response.ok)await cache.put(path,response.clone())}));await self.skipWaiting()})())});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(name=>name.startsWith('hvac-bdz-academy-')&&name!==CACHE_NAME).map(name=>caches.delete(name)));await self.clients.claim()})())});

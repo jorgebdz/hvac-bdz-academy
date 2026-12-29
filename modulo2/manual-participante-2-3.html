@@ -1,0 +1,270 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manual del participante 2.3 | HVAC BDZ Academy</title><style>body{margin:0;font:17px/1.65 Arial,sans-serif;color:#1f2933;background:#f5f8fb}header{padding:28px;background:#0B3C5D;color:white;border-bottom:6px solid #F28C28}header h1{margin:0;font-size:32px}main{max-width:980px;margin:22px auto;background:white;padding:35px;box-shadow:0 4px 20px #1232}h1{color:#0B3C5D;font-size:26px;margin-top:38px;border-bottom:2px solid #d9e2ec;padding-bottom:8px}header h1{color:white;border:0}li{margin:.35rem 0}table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}td,th{text-align:left;padding:9px;border:1px solid #ccdce5}th{background:#e6f1f7;color:#0B3C5D}nav a,.actions a{display:inline-block;padding:8px 12px;background:#0B3C5D;color:white;border-radius:5px;margin:4px;text-decoration:none}.actions{margin:0 0 20px}nav{background:white;padding:8px}img{max-width:100%;height:auto}p{overflow-wrap:anywhere}@media(max-width:700px){main{margin:0;padding:15px;font-size:15px}h1{font-size:22px}td,th{font-size:13px}}@media print{nav,.actions{display:none}main{box-shadow:none;padding:0}body{background:white}header{print-color-adjust:exact}}</style><script src="../academy-nav.js" defer></script></head><body><nav><a href="sesion-2-3.html">Sesión 2.3</a><a href="ficha-caso.html">Ficha oficial</a><a href="presentacion-2-3.html">Diapositivas</a></nav><header><h1>Manual del participante · Sesión 2.3</h1><p>Versión V4 original completa, reproducida desde el Word del paquete del curso.</p></header><main><div class="actions"><a href="lats23/manual-participante-v4.docx" download>Descargar Word</a><a href="lats23/manual-participante-v4.pdf" download>Descargar PDF</a></div><p><img src="lats23/manual-logo.png"
+style="width:2.4in;height:1.35523in" /></p>
+<p><strong>Manual del Participante</strong></p>
+<p><strong>Sesión 2.3 · LG LATS Load</strong></p>
+<p>Práctica integral, auditoría e interpretación</p>
+<p><strong>HVAC BDZ Academy · V4 · 05/10/2026</strong></p>
+<h1 id="objetivo-de-la-sesión">1. Objetivo de la sesión</h1>
+<p>Al finalizar, podrás crear/configurar un proyecto en LATS Load
+1.8.4.3, modelar Dirección del caso Oficina Administrativa BDZ, ejecutar
+Calculate, interpretar sensible/latente/total/TR/hora pico, comparar con
+HVAC BDZ Load mediante un protocolo de auditoría y generar un reporte.
+Meta: 8/10 en desempeño y 4/5 en conocimiento.</p>
+<h1 id="antes-de-entrar-a-clase">2. Antes de entrar a clase</h1>
+<ul>
+<li><p>LATS Load 1.8.4.3 instalado y verificado hasta Create Project /
+Room Information.</p></li>
+<li><p>Ficha Oficial M2 V1.0 y plano del caso disponibles.</p></li>
+<li><p>HVAC BDZ Load accesible para la comparación.</p></li>
+<li><p>Manual del Participante y lecturas complementarias disponibles en
+Academy.</p></li>
+<li><p>No descargar DLL/OCX ni modificar datos del caso para hacer
+coincidir resultados.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Soporte técnico:</strong> Si todavía no tienes LATS Load
+funcionando, utiliza la Guía de Instalación 1.8.4.3. La instalación es
+soporte técnico y no sustituye tiempo académico.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h1 id="caso-oficial-m2-v1.0">3. Caso oficial M2 V1.0</h1>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Espacio</strong></th>
+<th><strong>m²</strong></th>
+<th><strong>Personas</strong></th>
+<th><strong>Orientación</strong></th>
+<th><strong>Ventana</strong></th>
+<th><strong>Iluminación</strong></th>
+<th><strong>Equipos</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dirección</td>
+<td>16</td>
+<td>1</td>
+<td>Norte</td>
+<td>2.00 × 1.50 m</td>
+<td>160 W</td>
+<td>180 W</td>
+</tr>
+<tr class="even">
+<td>Recepción</td>
+<td>12</td>
+<td>2</td>
+<td>Oeste</td>
+<td>2.00 × 1.50 m</td>
+<td>120 W</td>
+<td>250 W</td>
+</tr>
+<tr class="odd">
+<td>Operativa</td>
+<td>20</td>
+<td>4</td>
+<td>Sur</td>
+<td>2.40 × 1.50 m</td>
+<td>200 W</td>
+<td>600 W</td>
+</tr>
+<tr class="even">
+<td>Sala de Juntas</td>
+<td>24</td>
+<td>6</td>
+<td>Este</td>
+<td>3.00 × 1.50 m</td>
+<td>288 W</td>
+<td>350 W</td>
+</tr>
+<tr class="odd">
+<td>Archivo/Impresión</td>
+<td>6</td>
+<td>1</td>
+<td>Interior</td>
+<td>Sin ventana</td>
+<td>48 W</td>
+<td>500 W</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>Guadalajara, Jalisco · planta baja.</p></li>
+<li><p>24 °C / 50 % HR · lunes a viernes 08:00–18:00.</p></li>
+<li><p>Altura libre 2.70 m · plenum 0.40 m.</p></li>
+<li><p>Vidrio claro sencillo 6 mm · sin sombreado exterior.</p></li>
+<li><p>Infiltración didáctica 0.10 ACH.</p></li>
+<li><p>Ventilación didáctica: Rp = 5 CFM/persona y Ra = 0.06
+CFM/ft².</p></li>
+</ul>
+<h1 id="método-de-trabajo">4. Método de trabajo</h1>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p><strong>PLANO → DATOS → SOFTWARE → RESULTADO →
+INTERPRETACIÓN</strong></p>
+<p>No aceptes un número sólo porque lo produjo el programa. Revisa
+primero que el modelo represente el espacio.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h1 id="secuencia-de-dirección">5. Secuencia de Dirección</h1>
+<ol type="1">
+<li><p>Crear/abrir OFICINA ADMINISTRATIVA BDZ y confirmar
+Guadalajara.</p></li>
+<li><p>Confirmar 24 °C / 50 % HR y horario de referencia.</p></li>
+<li><p>Crear Room Dirección: 4.00 × 4.00 m, 16 m², 2.70 m de altura y
+0.40 m de plenum.</p></li>
+<li><p>Clasificar techo, piso y particiones por la condición que existe
+al otro lado.</p></li>
+<li><p>Capturar fachada Norte y la construcción definida para el
+caso.</p></li>
+<li><p>Capturar ventana 2.00 × 1.50 m = 3.00 m², vidrio claro sencillo 6
+mm.</p></li>
+<li><p>Capturar 1 persona, 160 W de iluminación y 180 W de
+equipos.</p></li>
+<li><p>Capturar ventilación e infiltración con unidades
+documentadas.</p></li>
+<li><p>Guardar y revisar el checklist antes de calcular.</p></li>
+<li><p>Ejecutar Calculate y leer Space Load Summary.</p></li>
+<li><p>Registrar sensible, latente, total, TR y hora pico.</p></li>
+<li><p>Generar el reporte y conservar las evidencias.</p></li>
+</ol>
+<h1 id="fórmulas-de-apoyo">6. Fórmulas de apoyo</h1>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p><strong>Q = U × A × ΔT</strong></p>
+<p>Conducción simplificada a través de un cerramiento.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p><strong>V_bz = R_p × P_z + R_a × A_z</strong></p>
+<p>Ventilación de zona de respiración. Para Dirección ≈ 15.3 CFM con el
+criterio didáctico.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p><strong>V̇_infiltración = ACH × Volumen / 3600</strong></p>
+<p>Con volumen en m³ produce m³/s. Dirección: 0.10 ACH → ≈1.2
+L/s.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p><strong>1 TR = 12,000 BTU/h ≈ 3.517 kW</strong></p>
+<p>Conversión de magnitud; no es selección final de equipo.</p></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<h1 id="auditoría-hvac-bdz-load-vs-lats-load">7. Auditoría HVAC BDZ Load
+vs LATS Load</h1>
+<ul>
+<li><p>Ubicación y clima.</p></li>
+<li><p>Condiciones interiores.</p></li>
+<li><p>Geometría y orientación.</p></li>
+<li><p>Personas, iluminación y equipos.</p></li>
+<li><p>Construcción y vidrio.</p></li>
+<li><p>Ventilación e infiltración.</p></li>
+<li><p>Horarios y unidades.</p></li>
+<li><p>Metodología: sólo después de demostrar equivalencia de
+entradas.</p></li>
+</ul>
+<h1 id="evidencias">8. Evidencias</h1>
+<ul>
+<li><p>Captura de Room Information de Dirección.</p></li>
+<li><p>Captura de Space Load Summary.</p></li>
+<li><p>Reporte generado por LATS Load.</p></li>
+<li><p>Matriz HVAC BDZ Load vs LATS Load con al menos una observación
+técnica.</p></li>
+</ul>
+<h1 id="actividad-individual-posterior">9. Actividad individual
+posterior</h1>
+<p>Completa Recepción, Operativa, Sala de Juntas y Archivo/Impresión
+usando exactamente el mismo protocolo. La actividad consolida la
+habilidad sin agregar una Sesión 2.4.</p>
+<h1 id="lecturas-complementarias">10. Lecturas complementarias</h1>
+<ul>
+<li><p>Del espacio real al balance térmico.</p></li>
+<li><p>Envolvente, conducción, vidrio y orientación.</p></li>
+<li><p>Cargas internas: personas, iluminación y equipos.</p></li>
+<li><p>Ventilación, infiltración y carga de aire exterior.</p></li>
+<li><p>Unidades, conversiones y lectura de resultados.</p></li>
+<li><p>Auditoría HVAC BDZ Load vs LATS Load.</p></li>
+</ul>
+<h1 id="fuentes-de-referencia">Fuentes de referencia</h1>
+<ul>
+<li><p>ANSI/ASHRAE Standard 62.1-2025 · Ventilation and Acceptable
+Indoor Air Quality.</p></li>
+<li><p>ASHRAE Handbook—Fundamentals 2025 · transferencia térmica,
+ventilación/infiltración y cargas de enfriamiento.</p></li>
+<li><p>LG LATS Load 1.8.4.3 · Help integrado del software.</p></li>
+<li><p>HVAC BDZ Academy · Ficha Oficial M2 V1.0 · Oficina Administrativa
+BDZ.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Alcance:</strong> Las ecuaciones manuales ayudan a
+comprender, estimar y auditar el fenómeno físico. No sustituyen el
+método horario ni las rutinas internas de LATS Load o HVAC BDZ
+Load.</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</main></body></html>
